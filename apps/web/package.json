@@ -1,0 +1,29 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "check:all": "vp check && eslint . && stylelint \"src/**/*.css\" && knip",
+    "lint": "vp lint",
+    "lint:css": "stylelint \"src/**/*.css\"",
+    "format": "vp fmt",
+    "test": "vp test",
+    "test:e2e": "playwright test",
+    "prepare": "vp config"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "typescript": "~5.9.3",
+    "vite-plus": "latest"
+  }
+}

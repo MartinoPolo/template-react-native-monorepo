@@ -1,0 +1,12 @@
+{
+  "name": "mobile",
+  "private": true,
+  "version": "0.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Run: npx expo start to launch mobile app'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

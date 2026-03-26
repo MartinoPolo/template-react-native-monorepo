@@ -1,0 +1,21 @@
+{
+  "name": "template-react-native-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:api": "pnpm --filter api dev",
+    "build:web": "pnpm --filter web build",
+    "check:all": "pnpm --filter web check:all && pnpm --filter api check:all",
+    "test": "pnpm -r test",
+    "test:e2e": "pnpm --filter web test:e2e"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:@voidzero-dev/vite-plus-core@latest",
+      "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+    }
+  },
+  "packageManager": "pnpm@10.13.1"
+}

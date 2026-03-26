@@ -1,0 +1,16 @@
+{
+  "name": "shared",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "check:all": "vp check",
+    "test": "vp test"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite-plus": "latest"
+  }
+}

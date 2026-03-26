@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsx src/index.ts",
+    "check:all": "vp check",
+    "test": "vp test"
+  },
+  "dependencies": {
+    "hono": "^4.0.0",
+    "drizzle-orm": "latest",
+    "postgres": "latest"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "~5.9.3",
+    "vite-plus": "latest",
+    "@types/node": "^22.0.0"
+  }
+}
