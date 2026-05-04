@@ -6,10 +6,18 @@
   "scripts": {
     "dev:web": "pnpm --filter web dev",
     "dev:api": "pnpm --filter api dev",
+    "dev:mobile": "pnpm --filter mobile dev",
     "build:web": "pnpm --filter web build",
-    "check:all": "pnpm --filter web check:all && pnpm --filter api check:all",
+    "check:all": "pnpm --filter web check:all && pnpm --filter api check:all && pnpm --filter mobile check:all",
+    "lint": "eslint .",
     "test": "pnpm -r test",
     "test:e2e": "pnpm --filter web test:e2e"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "eslint": "^10.1.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "typescript-eslint": "^8.57.0"
   },
   "pnpm": {
     "overrides": {
