@@ -1,10 +1,10 @@
-import { defineConfig } from 'vite-plus';
-import react from '@vitejs/plugin-react';
+import { defineConfig } from "vite-plus";
+import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
   staged: {
-    '*': 'vp check --fix',
+    "*": "vp lint --threads=1 --fix && vp check --no-lint --fix",
   },
   lint: {
     options: {
@@ -13,8 +13,8 @@ export default defineConfig({
     },
   },
   test: {
-    environment: 'jsdom',
-    include: ['src/**/*.test.{ts,tsx}'],
+    environment: "jsdom",
+    include: ["src/**/*.test.{ts,tsx}"],
     coverage: {
       thresholds: {
         statements: 80,

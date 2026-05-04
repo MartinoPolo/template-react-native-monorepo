@@ -1,15 +1,15 @@
 {
   "name": "web",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vp dev",
     "build": "vp build",
     "preview": "vp preview",
-    "check:all": "vp check && eslint . && stylelint \"src/**/*.css\" && knip",
-    "lint": "vp lint",
-    "lint:css": "stylelint \"src/**/*.css\"",
+    "check:all": "vp lint --threads=1 && vp check --no-lint && eslint . && stylelint \"src/**/*.css\" --allow-empty-input && knip",
+    "lint": "vp lint --threads=1",
+    "lint:css": "stylelint \"src/**/*.css\" --allow-empty-input",
     "format": "vp fmt",
     "test": "vp test",
     "test:e2e": "playwright test",
@@ -20,10 +20,18 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@playwright/test": "^1.58.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.0",
+    "eslint": "^10.1.0",
+    "eslint-plugin-react-hooks": "^7.0.0",
+    "knip": "^6.0.0",
+    "stylelint": "^17.6.0",
+    "stylelint-config-standard": "^40.0.0",
     "typescript": "~5.9.3",
+    "typescript-eslint": "^8.57.0",
     "vite-plus": "latest"
   }
 }
