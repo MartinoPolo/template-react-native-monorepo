@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "0.0.0",
+    "orientation": "portrait",
+    "scheme": "mobile",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.example.mobile",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"]
+  }
+}

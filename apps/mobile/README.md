@@ -1,10 +1,19 @@
 # Mobile App
 
-This is a placeholder for the Expo + React Native app. To set up:
+Expo + React Native app with Expo Router (file-based routing), NativeWind (Tailwind CSS), and Gluestack UI.
 
-1. `npx create-expo-app@latest . --template blank-typescript`
-2. Install Gluestack UI: `pnpm add @gluestack-ui/themed`
-3. Install NativeWind: `pnpm add nativewind tailwindcss`
-4. Configure Expo Router for file-based routing
+## Development
 
-See the project REQUIREMENTS.md for full setup instructions.
+```bash
+pnpm run dev          # Start Expo dev server
+pnpm run dev:ios      # Start on iOS simulator
+pnpm run dev:android  # Start on Android emulator
+```
+
+## Structure
+
+```
+app/
+├── _layout.tsx       # Root layout
+└── index.tsx         # Home screen (/)
+```
