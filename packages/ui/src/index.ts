@@ -1,2 +1,1 @@
-// Shared UI components (Gluestack UI + NativeWind)
-export {};
+export { Button } from './Button';
